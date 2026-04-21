@@ -91,8 +91,8 @@ func search(query string) []*turtle.Emoji {
 	sort.Stable(scoring.SortedByScoreDsc{Query: query, Emojis: &keywordMatches})
 
 	results := [][]*turtle.Emoji{
-		nameSlugMatches,
 		keywordMatches,
+		nameSlugMatches,
 		categoryExactMatches,
 		categoryPrefixMatches,
 	}

@@ -33,6 +33,8 @@ func Score(query string, emoji *turtle.Emoji) int {
 		"pra": {"🙏"},
 		"cry": {"😢", "😭"},
 		"thu": {"👍", "👎"},
+		"bow": {"🙇", "🙇‍♂️", "🙇‍♀️"},
+		"cof": {"☕"},
 	}
 
 	for emojiNickname, emojiPriorities := range emojiNicknamePriorities {
